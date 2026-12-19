@@ -127,7 +127,6 @@
 itunes
 
 # From issue #42
-+.dhqclash.app
 +.dhqclash.com
 
 
